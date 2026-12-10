@@ -9,7 +9,7 @@ project:
   title: CHANGE-ME (your paper title)
   github: https://github.com/impact-scholars/isp-2026-2027-alligator-toffee
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
+   authors:
      - name:
          given: Moses Kolleh
         family: Sesay
