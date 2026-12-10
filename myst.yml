@@ -10,10 +10,10 @@ project:
   github: https://github.com/impact-scholars/isp-2026-2027-alligator-toffee
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
   # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
+     - name:
+         given: Moses Kolleh
+        family: Sesay
+      orcid: 0009-0002-9429-1672
   #     affiliations:
   #       - Your Institution
   #     email: you@example.org
